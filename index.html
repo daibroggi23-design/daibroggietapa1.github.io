@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+        rel="stylesheet">
+    <link rel="shortcut icon" href="./favicon.ico" type="image/x-icon">
+</head>
+<body class="scroll">
+    <header class="encabezado">
+        <nav class="navegacion">
+            <a class="navegacion__enlace" href="#presentacion">
+                <h2 class="navegacion__titulo">Informatorio</h2>
+            </a>
+            <ul class="enlaces">
+                <li class="enlaces__item">
+                    <a class="enlaces__enlace" href="#presentacion">Inicio</a>
+                </li>
+                <li class="enlaces__item">
+                    <a class="enlaces__enlace" href="#sobre-mi">Sobre mi</a>
+                </li>
+                <li class="enlaces__item">
+                    <a class="enlaces__enlace" href="#proyectos">Proyectos</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main class="principal">
+            <section class="presentacion" id="presentacion">
+                <div class="presentacion__contenedor_info">
+                    <h1 class="presentacion__titulo">Hola! Soy Daiana</h1>
+                    <p class="presentacion__parrafo">
+                        Desarrolladora web apasionada por crear experiencias digitales funcionales 
+                        y atractivas.
+                    </p>
+                    <div class="presentacion__contenedor_botones">
+                        <a href="#sobre-mi" class="boton" role="button">Sobre mí</a>
+                        <a href="./assets/docs/pdfinformatorio.pdf" target="_blank" class="boton boton_oscuro"
+                            role="button">Descargar CV</a>
+                    </div>
+                </div>
+            </section>
+            <article class="articulo sobre_mi" id="sobre-mi">
+                <h2 class="articulo__titulo">Un poco sobre mí</h2>
+                <div class="articulo__contenedor_descripciones">
+                    <section class="seccion_descripcion">
+                        <div class="seccion_descripcion__porta_retrato">
+                            <img 
+                            class="seccion_descripcion__imagen" 
+                            src="./assets/images/profile/trabajo1.jpg" 
+                            alt="foto trabajando en la oficina" 
+                            title="Trabajando en la oficina"
+                            />
+                        </div>
+                        <div class="seccion_descripcion__info scroll scroll_fino scroll_gris" 
+                        aria-label="descripcion personal">
+                            <h3 class="seccion_descripcion__titulo" id="mi_historia_titulo">Mi historia</h3>
+                            <p 
+                            class="seccion_descripcion__parrafo" 
+                            aria-label="Detalles de mi historia" 
+                            aria-describedby="mi_historia_titulo">
+                                Di mis primeros pasos en el mundo de la programación gracias al Informatorio, una 
+                                experiencia que me motivó a seguir desarrollándome en el área del desarrollo web.
+                            </p>
+                            <p 
+                            class="seccion_descripcion__parrafo" 
+                            aria-label="Detalles de mi historia" 
+                            aria-describedby="mi_historia_titulo">
+                                Durante este proceso, fui descubriendo el enorme potencial que tienen 
+                                la tecnología y el diseño para crear soluciones que faciliten la vida de las personas.
+                            </p>
+                            <p 
+                            class="seccion_descripcion__parrafo" 
+                            aria-label="Detalles de mi historia" 
+                            aria-describedby="mi_historia_titulo">
+                                Este portfolio forma parte del proyecto final optativo de la Etapa 1 del informatorio, 
+                                y refleja todo lo que aprendí y lo mucho que crecí durante este tiempo.
+                            </p>
+                            <p 
+                            class="seccion_descripcion__parrafo" 
+                            aria-label="Detalles de mi historia" 
+                            aria-describedby="mi_historia_titulo">
+                                Hoy mi meta es seguir aprendiendo, perfeccionando mis habilidades y trabajar 
+                                en proyectos que me permitan combinar creatividad, lógica y dedicación.
+                            </p>
+                        </div>
+                    </section>
+
+                    <section class="seccion_descripcion">
+                        <div 
+                         class="seccion_descripcion__info scroll scroll_fino scroll_gris" 
+                         aria-label="descripcion personal">
+                            <h3 class="seccion_descripcion__titulo" id="mis_hobbies_titulo">Mis hobbies</h3>
+                            <p 
+                            class="seccion_descripcion__parrafo" 
+                            aria-label="Detalles de mis hobbies" 
+                            aria-describedby="mis_hobbies_titulo">
+                                Además de la programación, me apasiona el mundo creativo.
+                            </p>
+                            <p 
+                            class="seccion_descripcion__parrafo" 
+                            aria-label="Detalles de mis hobbies" 
+                            aria-describedby="mis_hobbies_titulo">
+                                Disfruto del diseño gráfico, me permite transformar conceptos en piezas visuales 
+                                que transmiten mensajes claros y atractivos.
+                            </p>
+                            <p 
+                            class="seccion_descripcion__parrafo" 
+                            aria-label="Detalles de mis hobbies" 
+                            aria-describedby="mis_hobbies_titulo">
+                                La música es otra de mis grandes inspiraciones, siempre presente en mi día a día 
+                                y en mis procesos creativos.
+                                También me gusta crear contenidos audiovisuales, desde la producción hasta la edición, 
+                                donde puedo mezclar imagen, sonido y narrativa para dar vida a nuevas ideas.
+                            </p>
+                        </div>
+                        <div class="seccion_descripcion__porta_retrato">
+                            <img class="seccion_descripcion__imagen seccion_descripcion__imagen_variante" 
+                            src="./assets/images/profile/trabajo2 (2).jpg" 
+                            alt="foto mientras me encontraba en una reunion de trabajo" 
+                            title="Trabajando en la oficina">
+                        </div>
+                    </section>
+                </div>
+            </article>
+
+            <article class="articulo proyectos" id="proyectos">
+                <h2 class="articulo__titulo">Mis proyectos</h2>
+                <div class="contenedor_tarjetas_grid">
+                    <article class="tarjeta" aria-label="presentacion de proyecto personal">
+                        <img class="tarjeta__imagen"
+                        src="./assets/images/proyectos/calculadora.jpg" 
+                        alt="Imagen del proyecto"
+                        title="Proyecto de calculadora">
+                        <div class="tarjeta__contenido">
+                            <h3 class="tarjeta__titulo" id="titulo_proyecto_1">Calculadora</h3>
+                            <span class="tarjeta__divisor"></span>
+                            <p class="tarjeta__parrafo scroll scroll_fino"
+                            aria-label="descripcion de proyecto personal"
+                            aria-describedby="titulo_proyecto_1"> 
+                            Una calculadora simple y funcional, diseñada para ofrecer una experiencia intuitiva. 
+                            Desarrollada con JavaScript puro, permite realizar operaciones básicas con un diseño 
+                            limpio y responsive, ideal para usar desde cualquier dispositivo.
+                            </p>
+                            <a href="#" class="boton boton_oscuro" target="_blank">Ver proyecto</a>
+                        </div>
+                    </article>
+                    <article class="tarjeta" aria-label="presentacion de proyecto personal">
+                        <img class="tarjeta__imagen"
+                        src="./assets/images/proyectos/reproductor.jpg" 
+                        alt="imagen del proyecto"
+                        title="proyecto 2">
+                        <div class="tarjeta__contenido">
+                            <h3 class="tarjeta__titulo" id="titulo_proyecto_2">Reproductor</h3>
+                            <span class="tarjeta__divisor"></span>
+                            <p class="tarjeta__parrafo scroll scroll_fino scroll_gris"
+                            aria-label="descripcion de proyecto personal"
+                            aria-describedby="titulo_proyecto_2"> 
+                            Un reproductor de música minimalista con controles personalizados. Creado para explorar 
+                            la interacción entre diseño y funcionalidad, incorpora listas de reproducción dinámicas 
+                            y una interfaz moderna que mejora la experiencia del usuario.
+                            </p>
+                            <a href="#" class="boton" target="_blank">Ver proyecto</a>
+                        </div>
+                    </article>
+                    <article class="tarjeta" aria-label="presentacion de proyecto personal">
+                        <img class="tarjeta__imagen"
+                        src="./assets/images/proyectos/calendariooo.jpg"
+                        alt="imagen del proyecto"
+                        title="proyecto 3">
+                        <div class="tarjeta__contenido">
+                            <h3 class="tarjeta__titulo" id="titulo_proyecto_3">Calendario</h3>
+                            <span class="tarjeta__divisor"></span>
+                            <p class="tarjeta__parrafo scroll scroll_fino"
+                            aria-label="descripcion de proyecto personal"
+                            aria-describedby="titulo_proyecto_3">
+                            Un calendario interactivo que facilita la organización de eventos y tareas. Desarrollado 
+                            con un enfoque en la usabilidad y la estética, permite visualizar y gestionar actividades 
+                            de forma clara y eficiente.
+                        </p>
+                        <a href="#" class="boton boton_oscuro" target="_blank">Ver proyecto</a>
+                        </div>
+                    </article>
+                </div>
+            </article>
+    </main>
+
+    <footer class="pie_de_pagina" role="contentinfo">
+        <div class="pie_de_pagina__columna">
+            <h4 class="pie_de_pagina__titulo_columna">Mis redes</h4>
+            <ul class="enlaces enlaces_redes">
+                <li class="enlaces__item">
+                    <a class="enlaces__enlace enlaces__enlace_footer" 
+                    href="#"
+                    target="_blank">
+                    <img class="enlaces__icono"
+                    src="./assets/images/logos/github-logo.png" 
+                    alt="logo de github" 
+                    title="github">
+                </a>
+                </li>
+                <li class="enlaces__item">
+                    <a class="enlaces__enlace enlaces__enlace_footer"
+                    href="#"
+                    target="_blank">
+                    <img class="enlaces__icono"
+                    src="./assets/images/logos/ig-logo.png" 
+                    alt="logo de instagram"
+                    title="instagram">
+                </a>
+                </li>
+                <li class="enlaces__item">
+                    <a class="enlaces__enlace enlaces__enlace_footer"
+                    href="#"
+                    target="_blank">
+                    <img class="enlaces__icono"
+                    src="./assets/images/logos/x-logo.png" 
+                    alt="logo de x"
+                    title="X">
+                </a>
+                </li>
+            </ul>
+        </div>
+        <div class="pie_de_pagina__columna">
+            <h4 class="pie_de_pagina__titulo_columna">Contactame</h4>
+            <ul class="enlaces enlaces_vertical">
+                <li class="enlaces__item">
+                    <a class="enlaces__enlace enlaces__enlace_footer" 
+                    href="dabailen2003@gmail.com"
+                    target="_blank">Mail: dabailen2003@gmail.com</a>
+                </li>
+            </ul>
+        </div>
+        <div class="pie_de_pagina__columna" role="navigation">
+            <h4 class="pie_de_pagina__titulo_columna">Secciones</h4>
+            <ul class="enlaces enlaces_vertical">
+                <li class="enlaces__item">
+                    <a class="enlaces__enlace enlaces__enlace_footer"
+                    href="#presentacion">Inicio</a>
+                </li>
+                <li class="enlaces__item">
+                    <a class="enlaces__enlace enlaces__enlace_footer"
+                    href="#sobre-mi">Sobre mi</a>
+                </li>
+                <li class="enlaces__item">
+                    <a class="enlaces__enlace enlaces__enlace_footer"
+                    href="#proyectos">Proyectos</a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="pie_de_pagina__copyright">
+            <p>©️Copyright 2025</p> 
+        </div>
+    </footer>
+
+</body>
+</html>
